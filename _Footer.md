@@ -1,1 +1,1 @@
-![альт]()
+![альт](https://ya.cc/t/6y0GG_lFzRqWJ)
